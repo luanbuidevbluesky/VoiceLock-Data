@@ -2,7 +2,7 @@
 
 Theme images for the VoiceLock Android app, served via jsDelivr.
 
-## v2 (tag `v2.0.0`, current)
+## v2
 - Full images (1080x2340): `v2/themes/img_theme_<1..31>.webp`
 - Thumbnails (360x780): `v2/thumbs/img_theme_<1..31>.webp`
 
@@ -14,6 +14,5 @@ URL: `https://cdn.jsdelivr.net/gh/luanbuidevbluesky/VoiceLock-Data@v2.0.0/v2/{th
 21 milky way peaks, 22 palm shadow, 23 koi pond, 24 coral mist, 25 midnight flow, 26 glass ribbon,
 27 paper leaves, 28 layered peaks, 29 sleepy cat, 30 space walk, 31 one voice.
 
-## v1 (tag `v1.0.0`, old app builds)
-- Full images: `v1/themes/img_theme_<1..59>.webp`
-- Thumbnails: `v1/thumbs/img_theme_<1..59>.webp`
+
+The old 59-image set (`v1/`) was removed from the branch; it is still served from tag `v1.0.0`.
